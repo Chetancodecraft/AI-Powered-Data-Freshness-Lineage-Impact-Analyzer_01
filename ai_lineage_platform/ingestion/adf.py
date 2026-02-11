@@ -107,12 +107,17 @@ def fetch_adf_pipeline_activity_runs(config, start_iso: str = None, end_iso: str
         pipe_def = _get_pipeline_definition(pipeline_name)
         activity_configs = {a['name']: a for a in pipe_def.get('properties', {}).get('activities', [])} if pipe_def else {}
 
-        # Extract Trigger Type
+        # Extract Trigger Type (Requirement 8)
         invoked_by = run.get("invokedBy", {})
-        trigger_type = invoked_by.get("name", "Manual") if invoked_by.get("name") != "Manual" else "Manual"
-        trigger_meta = invoked_by.get("pipelineName")
-        if trigger_meta: 
-            trigger_type = "Pipeline"
+        trigger_name = invoked_by.get("name")
+        it = invoked_by.get("invokedByType", "Manual")
+        
+        if it == "PipelineReturnValue": trigger_type = "Pipeline"
+        elif it == "ScheduleTrigger": trigger_type = "Schedule"
+        elif trigger_name and trigger_name != "Manual": trigger_type = "Trigger"
+        else: trigger_type = "Manual"
+        
+        if invoked_by.get("pipelineName"): trigger_type = "Pipeline"
         
         # 2. Query Activity Runs
         activity_url = f"{base_url}/pipelineruns/{run_id}/queryActivityRuns?api-version=2018-06-01"
