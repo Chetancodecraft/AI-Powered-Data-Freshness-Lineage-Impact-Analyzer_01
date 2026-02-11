@@ -1,0 +1,11 @@
+azure-functions
+requests
+google-generativeai
+python-dotenv
+azure-identity
+pandas
+tabulate
+streamlit
+plotly
+streamlit-agraph
+graphviz
