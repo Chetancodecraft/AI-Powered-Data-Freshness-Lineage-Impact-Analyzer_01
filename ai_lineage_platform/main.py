@@ -14,6 +14,8 @@ sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from config.settings import ADF_CONFIG, DATABRICKS_CONFIG
 from ingestion.adf import fetch_adf_pipeline_activity_runs
 from ingestion.databricks_uc import fetch_audit_job_runs, fetch_table_writes, fetch_latest_table_writes
+from ingestion.databricks_jobs import get_run_state
+from core.ai_classifier import classify_error
 
 DISCOVERY_WINDOW_HOURS = 48
 
@@ -120,6 +122,68 @@ def main():
         # Track failure status per pipeline run (Requirement 5)
         pipeline_run_failures = {} # run_id -> bool (True if any activity failed)
         
+        # AI-RCA: Track Unique Failures for Classification
+        failures_to_classify = [] # List of dicts: {error, context, job_run_id}
+        
+        def get_tables_for_task(tid, jid):
+            window = task_windows.get(tid, {})
+            t_start = window.get('start')
+            t_end = window.get('end')
+            
+            matched = set()
+            # 1. Direct matches by tid
+            for fact in writes_by_run.get(tid, []):
+                matched.add(fact['table'])
+            
+            # 2. Temporal matches by jid
+            if jid and jid != tid and t_start:
+                upper_bound = t_end if t_end else t_start + timedelta(minutes=30)
+                for fact in writes_by_run.get(jid, []):
+                    if fact['time'] and t_start <= fact['time'] <= upper_bound:
+                        matched.add(fact['table'])
+            
+            return sorted([t for t in matched if t])
+
+        # ---------------------------------------------------------
+        # Pre-computation: Build Expected Outputs Map (Metric Learning)
+        # ---------------------------------------------------------
+        # Map: (pipeline, activity) -> set(tables)
+        # Map: (notebook_path) -> set(tables)
+        expected_outputs = defaultdict(set)
+        notebook_outputs = defaultdict(set)
+
+        # 1. Learn from ADF Runs
+        if not adf_df.empty:
+            for _, row in adf_df.iterrows():
+                if row['activity_status'] == 'Succeeded':
+                    jid_raw = row['job_run_id']
+                    if pd.notna(jid_raw):
+                        jid = str(int(float(jid_raw))) if str(jid_raw).replace('.0','').isdigit() else str(jid_raw)
+                        tables = [x['table'] for x in writes_by_run.get(jid, [])]
+                        if tables:
+                            key = (row['pipeline_name'], row['activity_name'])
+                            expected_outputs[key].update(tables)
+                            
+                            # Also learn notebook -> tables if available
+                            if row.get('notebook_path'):
+                                notebook_outputs[row['notebook_path']].update(tables)
+
+        # 2. Learn from Manual Runs (Audit)
+        for jid, meta in job_metadata.items():
+             tables = [x['table'] for x in writes_by_run.get(jid, [])]
+             if tables:
+                 # Find notebook for this job
+                 # Simple heuristic: take first task's notebook
+                 tasks = job_to_tasks.get(jid, [])
+                 for tid in tasks:
+                     nb = task_info.get(tid, {}).get('notebook')
+                     if nb:
+                         notebook_outputs[nb].update(tables)
+
+        # AI-RCA: Track Unique Failures/Suspicious items for Classification
+        # List of dicts: {error, context, job_run_id, status_type}
+        analysis_queue = [] 
+        
         def get_tables_for_task(tid, jid):
             window = task_windows.get(tid, {})
             t_start = window.get('start')
@@ -159,6 +223,21 @@ def main():
                     latest_act = a_group.sort_values('pipeline_start', ascending=False).iloc[0]
                     status_str = f"({latest_act['activity_status']})"
                     
+                    # -------------------------------------------------
+                    # 1. AT_RISK Detection (Explicit Failure)
+                    # -------------------------------------------------
+                    if latest_act['activity_status'] in ['Failed', 'TimedOut', 'Canceled']:
+                        err_msg = latest_act.get('error_message') or "Unknown failure (Status: {})".format(latest_act['activity_status'])
+                        analysis_queue.append({
+                            'error': err_msg,
+                            'job_run_id': latest_act.get('job_run_id', 'N/A'),
+                            'pipeline': p_name,
+                            'activity': act_name,
+                            'notebook_path': latest_act.get('notebook_path'),
+                            'context_type': 'ADF_Activity',
+                            'status_type': 'AT_RISK'
+                        })
+                    
                     # Collect all job runs and sources associated with this activity
                     act_jids = []
                     all_sources = set()
@@ -194,13 +273,40 @@ def main():
                             
                             path = latest_act.get('notebook_path') or "Unknown Path"
                             tables = list(set(writes_by_run.get(jid, [])))
-                            if not tables:
-                                print(f"         └── Notebook: {path}")
-                                print(f"               └── Task executed but wrote no tables")
-                                # For direct notebooks, we don't have a list of 'expected' tables,
-                                # so SUSPICIOUS logic is tricky. But if we knew it WAS supposed to write,
-                                # we could mark it. For now, we'll focus on Job/Task suspiciousness.
-                            else:
+                            
+                            # -------------------------------------------------
+                            # 2. SUSPICIOUS Detection (Silent Success) for Notebooks
+                            # -------------------------------------------------
+                            if not tables and latest_act['activity_status'] == 'Succeeded':
+                                expected = expected_outputs.get((p_name, act_name)) or notebook_outputs.get(path)
+                                if expected:
+                                    print(f"         └── Notebook: {path}")
+                                    print(f"               └── ⚠ Activity executed but wrote no tables (Expected: {len(expected)})")
+                                    
+                                    # Add to Analysis Queue with Synthetic Error
+                                    analysis_queue.append({
+                                        'error': f"Job succeeded but produced ZERO output rows. Expected tables {list(expected)} not written.",
+                                        'job_run_id': jid,
+                                        'pipeline': p_name,
+                                        'activity': act_name,
+                                        'notebook_path': path,
+                                        'context_type': 'ADF_Activity',
+                                        'status_type': 'SUSPICIOUS'
+                                    })
+                                    
+                                    # Mark Registry
+                                    for t in expected:
+                                        reg = table_health_registry[t]
+                                        reg['latest_job_run'] = jid
+                                        reg['is_suspicious'] = True
+                                        reg['job_status'] = 'Succeeded'
+                                        reg['pipeline'] = p_name
+                                        reg['activity'] = act_name
+                                else:
+                                     print(f"         └── Notebook: {path}")
+                                     print(f"               └── Task executed but wrote no tables")
+
+                            elif tables:
                                 print(f"         └── Notebook: {path}")
                                 if tables:
                                     for t in sorted(tables):
@@ -241,21 +347,37 @@ def main():
                             for tid in tasks:
                                 t_tables = get_tables_for_task(tid, jid)
                                 all_job_tables.extend(t_tables)
-                                
-                                # SUSPICIOUS DETECTION: Success but no writes for this task?
-                                if not t_tables and latest_act['activity_status'] == 'Succeeded':
-                                    # Note: We only mark SUSPICIOUS if we knew the task was supposed to write.
-                                    # For a general discovery engine, we'll mark all tables that this JOB 
-                                    # usually writes if the run ID has zero writes but success.
-                                    pass # Logic refined below
                             
-                            if not all_job_tables:
+                            # -------------------------------------------------
+                            # 2b. SUSPICIOUS Detection (Silent Success) for Jobs
+                            # -------------------------------------------------
+                            if not all_job_tables and latest_act['activity_status'] == 'Succeeded':
+                                expected = expected_outputs.get((p_name, act_name))
+                                if expected:
+                                    print(f"         └── ⚠ Job Run {jid} executed but wrote no tables (Expected: {len(expected)})")
+                                     # Add to Analysis Queue
+                                    analysis_queue.append({
+                                        'error': f"Job succeeded but produced ZERO output rows. Expected tables {list(expected)} not written.",
+                                        'job_run_id': jid,
+                                        'pipeline': p_name,
+                                        'activity': act_name,
+                                        'notebook_path': 'Multiple',
+                                        'context_type': 'ADF_Activity',
+                                        'status_type': 'SUSPICIOUS'
+                                    })
+                                    # Mark Registry
+                                    for t in expected:
+                                        reg = table_health_registry[t]
+                                        reg['latest_job_run'] = jid
+                                        reg['is_suspicious'] = True
+                                        reg['job_status'] = 'Succeeded'
+                                        reg['pipeline'] = p_name
+                                        reg['activity'] = act_name
+                                else:
+                                    print(f"         └── ⚠ Job Run {jid} executed but wrote no tables")
+
+                            elif not all_job_tables:
                                 print(f"         └── ⚠ Job Run {jid} executed but wrote no tables")
-                                # If the job succeeded but wrote nothing, mark all tables it USUALLY writes as SUSPICIOUS
-                                if latest_act['activity_status'] == 'Succeeded':
-                                    for t, r in table_health_registry.items():
-                                        if r['latest_job_run'] == jid: # This is retrospective, might need better tracking
-                                            r['is_suspicious'] = True
                             else:
                                 print(f"         └── Databricks Job Run: {jid}")
                                 for tid in sorted(tasks):
@@ -304,13 +426,6 @@ def main():
                                         marker = "⚠ " if "Databricks" in str(latest_act.get('activity_type', '')) else ""
                                         print(f"{prefix}└── {marker}Task executed but wrote no tables")
                                         
-                                        # SUSPICIOUS Detection (Requirement 4/7)
-                                        if latest_act['activity_status'] == 'Succeeded':
-                                            # If job succeeded but wrote nothing, we mark it.
-                                            # We need to find which tables this job NORMALLY writes (heuristic)
-                                            # For now, mark the health registry if we have a table entry
-                                            pass
-                                            
                 print("")
 
         # Step 5: Handle Manual Executions
@@ -321,6 +436,27 @@ def main():
             print("================================================================================\n")
             for jid in sorted(remaining_jobs, reverse=True):
                 meta = job_metadata[jid]
+                
+                # Check for runFailed in audit (Manual Run Failure)
+                # Since we reverted SQL error extraction, we use API call here
+                has_failure = any(r['action'] == 'runFailed' for r in db_audit if str(r['job_run_id']) == str(jid))
+                nb_path = next((r['notebook_path'] for r in db_audit if str(r['job_run_id']) == str(jid) and r.get('notebook_path')), None)
+
+                if has_failure:
+                    print(f"   [!] Fetching error details for failed manual run {jid}...")
+                    run_state = get_run_state(jid)
+                    err_msg = run_state.get('state_message')
+                    if err_msg:
+                         analysis_queue.append({
+                            'error': err_msg,
+                            'job_run_id': jid,
+                            'pipeline': 'MANUAL',
+                            'activity': 'ManualRun',
+                            'notebook_path': nb_path,
+                            'context_type': 'Manual_Run',
+                            'status_type': 'AT_RISK'
+                        })
+
                 r_time = parse_iso_time(meta['time'])
                 
                 tasks = job_to_tasks.get(jid, [])
@@ -329,7 +465,30 @@ def main():
                     all_job_tables.extend(get_tables_for_task(tid, jid))
                 
                 if not all_job_tables:
-                    print(f"   └── ⚠ Job Run {jid} executed but wrote no tables (Started: {r_time.isoformat() if r_time else 'N/A'})")
+                    expected = notebook_outputs.get(nb_path) if nb_path else None
+                    if expected and not has_failure:
+                         print(f"   └── ⚠ Job Run {jid} executed but wrote no tables (Expected: {len(expected)})")
+                         analysis_queue.append({
+                            'error': f"Manual Job succeeded but produced ZERO output rows. Expected tables {list(expected)} not written.",
+                            'job_run_id': jid,
+                            'pipeline': 'MANUAL',
+                            'activity': 'ManualRun',
+                            'notebook_path': nb_path,
+                            'context_type': 'Manual_Run',
+                            'status_type': 'SUSPICIOUS'
+                        })
+                         # Mark Registry
+                         for t in expected:
+                            reg = table_health_registry[t]
+                            # Only update if no better run found
+                            if reg['latest_job_run'] == 'N/A' or (isinstance(reg['latest_job_run'], str) and reg['latest_job_run'].isdigit() and isinstance(jid, str) and jid.isdigit() and int(reg['latest_job_run']) < int(jid)): # Comparing strings is risky but jid is numeric-ish
+                                reg['latest_job_run'] = jid
+                                reg['is_suspicious'] = True
+                                reg['job_status'] = 'Succeeded'
+                                reg['pipeline'] = 'MANUAL'
+                                reg['activity'] = 'ManualRun'
+                    else:
+                        print(f"   └── ⚠ Job Run {jid} executed but wrote no tables (Started: {r_time.isoformat() if r_time else 'N/A'})")
                 else:
                     print(f"   └── Job Run: {jid} (Started: {r_time.isoformat() if r_time else 'N/A'})")
                     for tid in sorted(tasks):
@@ -365,9 +524,47 @@ def main():
                             prefix = "                    " if nb else "              "
                             print(f"{prefix}└── ⚠ Task executed but wrote no tables")
 
-        # Step 6: Table Health Report (Freshness & SLO)
-        print("="*80)
-        print("TABLE HEALTH REPORT (SLO: 60 Minutes)")
+        # ==========================================
+        # AI-RCA: Process Accumulated Analysis Queue
+        # ==========================================
+        rca_results = {} # job_run_id -> {bucket, summary}
+        
+        if analysis_queue:
+            print(f"[AI-RCA] Processing {len(analysis_queue)} items for analysis...")
+            
+            # Deduplicate by Error Message + Context to save API calls
+            # cache key: job_run_id (assuming one main failure per job run for simplicity)
+            unique_failures = {}
+            for f in analysis_queue:
+                key = f.get('job_run_id')
+                if key and key not in unique_failures:
+                    unique_failures[key] = f
+            
+            current = 0
+            total = len(unique_failures)
+            for jid, fail_ctx in unique_failures.items():
+                current += 1
+                err_msg = fail_ctx['error']
+                if not err_msg: continue
+                
+                # Check Cache (Local in-memory for this script run)
+                if jid in rca_results:
+                    continue
+                    
+                print(f"[AI-RCA] ({current}/{total}) Analyzing Job {jid} ({fail_ctx['status_type']})...")
+                try:
+                    classification = classify_error(err_msg, fail_ctx)
+                    rca_results[jid] = {
+                        'bucket': classification.get('bucket', 'Unknown'),
+                        'summary': classification.get('summary', 'No summary available.')
+                    }
+                except Exception as e:
+                    print(f"   [!] AI Call Failed: {e}")
+                    rca_results[jid] = {'bucket': 'AI_ERROR', 'summary': str(e)}
+
+        # Step 6: Unified Table Health Report
+        print("\n" + "="*80)
+        print("UNIFIED TABLE HEALTH & RCA REPORT (SLO: 60 Minutes)")
         print("="*80)
         
         SLO_MINUTES = 60
@@ -390,7 +587,7 @@ def main():
                 if reg['reason_modifiers']: reason += f" ({', '.join(reg['reason_modifiers'])})"
             elif reg['is_suspicious']:
                 status = "SUSPICIOUS"
-                reason = "Latest job indicates success, but no write was recorded in Unity Catalog."
+                reason = "Latest job indicates success, but no write was recorded to this table."
             elif latency > SLO_MINUTES:
                 status = "STALE"
                 reason = f"Latency ({latency}m) exceeds SLO ({SLO_MINUTES}m)."
@@ -398,17 +595,25 @@ def main():
                 status = "STALE"
                 reason = "No write history found within the discovery window (Metadata Gap)."
                 
-            status_marker = "⚠ " if status != "HEALTHY" else ""
+            status_marker = "⚠ " if status != "HEALTHY" else "✔ "
+            
+            # Print Unified Block
             print(f"TABLE: {status_marker}{tbl}")
             print("-" * 40)
-            print(f"Last Write Time : {last_write.isoformat() if last_write else 'N/A'}")
-            print(f"SLO             : {SLO_MINUTES} minutes")
-            print(f"Latency         : {latency} minutes")
-            print(f"Latest Job Run  : {reg['latest_job_run']}")
-            print(f"ADF Pipeline    : {reg['pipeline']} (Trigger: {reg['trigger']})")
-            print(f"Upstream Activ. : {reg['activity']}")
-            print(f"Status          : {status}")
-            print(f"Reason          : {reason}")
+            print(f"  Latest Job Run  : {reg['latest_job_run']}")
+            print(f"  Pipeline/Activity: {reg['pipeline']} / {reg['activity']}")
+            print(f"  Trigger         : {reg['trigger']}")
+            print(f"  Last Write      : {last_write.isoformat() if last_write else 'N/A'}")
+            print(f"  Latency         : {latency} min (SLO: {SLO_MINUTES})")
+            print(f"  Status          : {status}")
+            
+            if status in ['AT_RISK', 'SUSPICIOUS']:
+                 rca = rca_results.get(reg['latest_job_run'])
+                 if rca:
+                     print(f"  Failure Bucket  : {rca.get('bucket')}")
+                     print(f"  RCA Summary     : {rca.get('summary')}")
+            
+            print(f"  Reason          : {reason}")
             print("=" * 80)
 
         print("\n--- Discovery Cycle Complete ---\n")

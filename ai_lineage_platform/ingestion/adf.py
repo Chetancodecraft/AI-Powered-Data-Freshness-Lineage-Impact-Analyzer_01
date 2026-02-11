@@ -177,6 +177,7 @@ def fetch_adf_pipeline_activity_runs(config, start_iso: str = None, end_iso: str
                 "job_run_id": job_run_id,
                 "notebook_path": notebook_path,
                 "activity_status": act_status,
+                "error_message": act_output.get("error", {}).get("message") or act_output.get("runError", {}).get("message") or act_output.get("failureMessage"),
                 "sources": list(set(sources)), # Deduplicate
                 "start_time": act.get("activityRunStart"),
                 "end_time": act.get("activityRunEnd")

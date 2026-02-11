@@ -48,7 +48,7 @@ def _execute_sql(query: str) -> List[list]:
 
 def fetch_audit_job_runs(start_iso: str = None, end_iso: str = None) -> List[dict]:
     """Step 1: Extract execution graph and ADF tags from Audit logs logic."""
-    where_clause = "WHERE service_name = 'jobs' AND action_name IN ('runStart', 'runSucceeded')"
+    where_clause = "WHERE service_name = 'jobs' AND action_name IN ('runStart', 'runSucceeded', 'runFailed')"
     if start_iso:
         where_clause += f" AND event_time >= '{start_iso}'"
     if end_iso:

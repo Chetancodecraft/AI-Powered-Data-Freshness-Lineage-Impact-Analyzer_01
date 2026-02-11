@@ -36,6 +36,11 @@ PBI_CONFIG = {
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-1.5-flash")
 
+# Grok / Llama Configuration
+GROK_API_KEY = os.environ.get("GROK_API_KEY")
+GROK_API_ENDPOINT = os.environ.get("GROK_API_ENDPOINT", "https://api.groq.com/openai/v1/chat/completions")
+GROK_MODEL = os.environ.get("GROK_MODEL", "llama-3.1-8b-instant")
+
 ADF_DEBUG_MODE = os.environ.get("ADF_DEBUG_MODE", "False") == "True"
 
 # Documentation:

@@ -40,3 +40,31 @@ def fetch_databricks_jobs() -> List[Dict]:
     except Exception as e:
         print(f"[Databricks Jobs] Error fetching jobs: {e}")
         return []
+
+def get_run_state(run_id: str) -> Dict[str, str]:
+    """Fetches result state and message for a specific run."""
+    token = DATABRICKS_CONFIG.get("token")
+    host = DATABRICKS_CONFIG.get("host")
+    
+    if not token or not host or not run_id:
+        return {}
+
+    url = f"{host}/api/2.1/jobs/runs/get"
+    headers = {"Authorization": f"Bearer {token}"}
+    params = {"run_id": run_id}
+
+    try:
+        response = requests.get(url, headers=headers, params=params, timeout=10)
+        # 404 means run not found, not critical error
+        if response.status_code == 404: return {}
+        response.raise_for_status()
+        
+        data = response.json()
+        state = data.get("state", {})
+        return {
+            "result_state": state.get("result_state", "UNKNOWN"),
+            "state_message": state.get("state_message", "")
+        }
+    except Exception as e:
+        # print(f"[Databricks Jobs] Error fetching run {run_id}: {e}")
+        return {}
