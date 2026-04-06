@@ -3,6 +3,7 @@ import requests
 import json
 from typing import List
 from config.settings import DATABRICKS_CONFIG
+from core.lineage.normalization import normalize_run_id
 
 def _execute_sql(query: str) -> List[list]:
     """Helper to execute SQL via the Databricks SQL Warehouse API with polling."""
@@ -18,7 +19,7 @@ def _execute_sql(query: str) -> List[list]:
     payload = {"statement": query, "warehouse_id": warehouse_id}
 
     try:
-        response = requests.post(url, headers=headers, json=payload, timeout=60)
+        response = requests.post(url, headers=headers, json=payload, timeout=120)
         response.raise_for_status()
         data = response.json()
         
@@ -26,12 +27,12 @@ def _execute_sql(query: str) -> List[list]:
         state = data.get("status", {}).get("state")
         
         # Polling Loop
-        max_retries = 15
+        max_retries = 30 # Increased retries
         retries = 0
         while state in ["PENDING", "RUNNING"] and retries < max_retries:
             time.sleep(2)
             poll_url = f"{host}/api/2.0/sql/statements/{statement_id}"
-            response = requests.get(poll_url, headers=headers, timeout=60)
+            response = requests.get(poll_url, headers=headers, timeout=120)
             response.raise_for_status()
             data = response.json()
             state = data.get("status", {}).get("state")
@@ -46,77 +47,92 @@ def _execute_sql(query: str) -> List[list]:
         print(f"[SQL Exception] {e}")
         return []
 
-def fetch_audit_job_runs(start_iso: str = None, end_iso: str = None) -> List[dict]:
-    """Step 1: Extract execution graph and ADF tags from Audit logs logic."""
+def fetch_execution_graph(start_iso: str = None, end_iso: str = None) -> List[dict]:
+    """
+    Phase B: Extract robust execution hierarchy (Job -> Task -> Notebook).
+    Handles:
+    1. Parent-Child relationships (Nested Runs)
+    2. ADF Tags (The Link)
+    3. Status & Timing
+    """
     where_clause = "WHERE service_name = 'jobs' AND action_name IN ('runStart', 'runSucceeded', 'runFailed')"
-    if start_iso:
-        where_clause += f" AND event_time >= '{start_iso}'"
-    if end_iso:
-        where_clause += f" AND event_time <= '{end_iso}'"
+    if start_iso: where_clause += f" AND event_time >= '{start_iso}'"
+    if end_iso: where_clause += f" AND event_time <= '{end_iso}'"
 
-    # Use from_json to safely extract tags from the request_params['tags'] JSON string
+    # We fetch raw fields and parse them carefully
     query = f"""
     SELECT 
         event_time,
         action_name,
-        request_params['jobRunId'] AS job_run_id,
+        request_params['jobRunId'] AS job_run_id,  -- Top level run ID
+        request_params['runId'] AS run_id,         -- Actual Task/Run ID
         request_params['jobId'] AS job_id,
         request_params['notebookPath'] AS notebook_path,
-        request_params['runId'] AS run_id,
         request_params['taskKey'] AS task_key,
+        
+        -- Parent linkage for nested runs
+        request_params['parentRunId'] AS parent_run_id,
+        
+        -- ADF Tags for Linking (Crucial)
         from_json(request_params['tags'], 'map<string,string>')['AzureDataFactoryPipelineName'] AS adf_pipeline,
         from_json(request_params['tags'], 'map<string,string>')['AzureDataFactoryPipelineRunId'] AS adf_run_id,
-        from_json(request_params['tags'], 'map<string,string>')['AzureDataFactoryActivityName'] AS adf_activity
+        from_json(request_params['tags'], 'map<string,string>')['AzureDataFactoryActivityName'] AS adf_activity,
+        from_json(request_params['tags'], 'map<string,string>')['AzureDataFactoryActivityRunId'] AS adf_act_run_id
     FROM system.access.audit
     {where_clause}
     ORDER BY event_time ASC
-    LIMIT 10000
+    LIMIT 20000
     """
     rows = _execute_sql(query)
     results = []
+    
     for row in rows:
+        # Standardized "Execution" Schema
         results.append({
             "event_time": row[0],
-            "action": row[1],
-            "job_run_id": row[2],
-            "job_id": row[3],
-            "notebook_path": row[4],
-            "run_id": row[5],
+            "action": row[1], # runStart / runSucceeded / runFailed
+            "job_run_id": normalize_run_id(row[2]),  # The Root Job Run
+            "task_run_id": normalize_run_id(row[3]), # The Specific Task/Sub-run
+            "job_id": str(row[4]),
+            "notebook_path": row[5],
             "task_key": row[6],
-            "adf_pipeline": row[7],
-            "adf_run_id": row[8],
-            "adf_activity": row[9]
+            "parent_run_id": normalize_run_id(row[7]),
+            # Linkage Data
+            "adf_pipeline": row[8],
+            "adf_run_id": normalize_run_id(row[9]),
+            "adf_activity": row[10],
+            "adf_act_run_id": normalize_run_id(row[11])
         })
     return results
 
 def fetch_table_writes(start_iso: str = None, end_iso: str = None) -> List[dict]:
-    """Phase A: Extract recent Task -> UC Tables mapping (Including event_time)."""
-    # Note: We fetch both TASK and JOB because UC sometimes clumps tasks under JOB
+    """PHASE C: Extract RAW Table Writes (N-to-N mapping)."""
+    # Note: entity_run_id matches run_id from system.access.audit
     where_clause = "WHERE entity_type IN ('TASK', 'JOB', 'NOTEBOOK', 'PIPELINE')"
-    if start_iso:
-        where_clause += f" AND event_time >= '{start_iso}'"
-    if end_iso:
-        where_clause += f" AND event_time <= '{end_iso}'"
+    if start_iso: where_clause += f" AND event_time >= '{start_iso}'"
+    if end_iso: where_clause += f" AND event_time <= '{end_iso}'"
 
     query = f"""
     SELECT 
-        entity_run_id,
+        entity_run_id,         -- This is the Link Key to Phase B (task_run_id)
         target_table_full_name,
         entity_type,
-        event_time
+        event_time,
+        source_table_full_name -- Capture Read/Write logic if available
     FROM system.access.table_lineage
     {where_clause}
     ORDER BY event_time DESC
-    LIMIT 10000
+    LIMIT 20000
     """
     rows = _execute_sql(query)
     results = []
     for row in rows:
         results.append({
-            "run_id": row[0],
-            "table": row[1],
+            "task_run_id": normalize_run_id(row[0]), # Normalized Name
+            "table_name": row[1],
             "entity_type": row[2],
-            "event_time": row[3]
+            "write_time": row[3],
+            "source_table": row[4]
         })
     return results
 
@@ -148,11 +164,63 @@ def fetch_latest_table_writes(table_names: List[str]) -> List[dict]:
     for row in rows:
         results.append({
             "table": row[0],
-            "run_id": row[1],
+            "run_id": normalize_run_id(row[1]),
             "entity_type": row[2],
             "last_write": row[3]
         })
     return results
 
-def get_node_id_for_table(catalog: str, schema: str, table: str) -> str:
-    return f"uc::{catalog}::{schema}::{table}"
+def fetch_existing_tables() -> List[dict]:
+    """Fetch current list of all tables with last_altered time for real-time verification."""
+    # We query all tables across all catalogs/schemas reachable
+    query = """
+    SELECT 
+        table_catalog || '.' || table_schema || '.' || table_name,
+        last_altered
+    FROM system.information_schema.tables
+    """
+    rows = _execute_sql(query)
+    # Filter out None and return dict list
+    return [{"table": row[0], "last_altered": row[1]} for row in rows if row[0]]
+
+def fetch_lineage_graph(start_iso: str = None, end_iso: str = None) -> List[dict]:
+    """Fetch complete table-to-table and notebook-to-table lineage graph."""
+    # 1. Table to Table Lineage
+    query_t2t = f"""
+    SELECT DISTINCT
+        source_table_full_name,
+        target_table_full_name
+    FROM system.access.table_lineage
+    WHERE source_table_full_name IS NOT NULL 
+      AND target_table_full_name IS NOT NULL
+    """
+    if start_iso: query_t2t += f" AND event_time >= '{start_iso}'"
+    if end_iso: query_t2t += f" AND event_time <= '{end_iso}'"
+
+    # 2. Notebook to Table Lineage (Join with Audit to get Path)
+    query_n2t = f"""
+    SELECT DISTINCT
+        COALESCE(audit.request_params['notebookPath'], 'InferredNotebook') as source,
+        target_table_full_name as target
+    FROM system.access.table_lineage lineage
+    LEFT JOIN system.access.audit audit ON lineage.entity_run_id = audit.request_params['runId']
+    WHERE lineage.entity_type = 'NOTEBOOK'
+      AND target_table_full_name IS NOT NULL
+    """
+    if start_iso: query_n2t += f" AND lineage.event_time >= '{start_iso}'"
+    if end_iso: query_n2t += f" AND lineage.event_time <= '{end_iso}'"
+
+    full_query = f"""
+    ({query_t2t})
+    UNION ALL
+    ({query_n2t})
+    """
+    
+    rows = _execute_sql(full_query)
+    results = []
+    for row in rows:
+        results.append({
+            "source": row[0],
+            "target": row[1]
+        })
+    return results

@@ -4,6 +4,7 @@ import pandas as pd
 from datetime import datetime, timedelta, timezone
 from utils.auth import get_bearer_token
 from utils.db import upsert_adf_metadata
+from core.lineage.normalization import normalize_run_id
 from config.settings import ADF_DEBUG_MODE
 
 def _derive_system(type_str: str) -> str:
@@ -27,7 +28,8 @@ def _categorize_error(msg: str) -> str:
 
 def fetch_adf_pipeline_activity_runs(config, start_iso: str = None, end_iso: str = None):
     """
-    Discovers ADF activity metadata and produces a clean Lineage Fact DataFrame.
+    Discovers ALL ADF pipeline runs (Manual, Scheduled, Triggered) and applies
+    stability filtering post-ingestion.
     """
     sub = config.get("subscription_id")
     rg = config.get("resource_group")
@@ -50,19 +52,16 @@ def fetch_adf_pipeline_activity_runs(config, start_iso: str = None, end_iso: str
     if not start_iso:
         now = datetime.now(timezone.utc)
         start_iso = (now - timedelta(hours=48)).isoformat()
-    if not end_iso:
-        now = datetime.now(timezone.utc)
-        end_iso = now.isoformat()
-
+    # Requirement 1 & 2: Fetch ALL runs (Manual, Scheduled, Reruns)
+    # Using lastUpdated filter ensures we don't miss runs that started before the window
+    # but were updated during it.
     payload = {
         "lastUpdatedAfter": start_iso,
         "lastUpdatedBefore": end_iso,
-        "filters": [
-            {"operand": "RunStart", "operator": "GreaterThan", "values": [start_iso]},
-            {"operand": "RunStart", "operator": "LessThan", "values": [end_iso]}
-        ]
+        "filters": [], 
+        "orderBy": [{"orderBy": "RunStart", "order": "DESC"}]
     }
-
+    
     runs = []
     try:
         while True:
@@ -76,10 +75,30 @@ def fetch_adf_pipeline_activity_runs(config, start_iso: str = None, end_iso: str
                 break
             query_url = next_link
             
-        print(f"[ADF Ingest] Scanning {len(runs)} pipeline runs for lineage facts...")
+        print(f"[ADF Ingest] Fetched {len(runs)} raw pipeline runs from window.")
     except Exception as e:
         print(f"[ADF Ingest] Error querying pipeline runs: {e}")
         return pd.DataFrame()
+
+    # Requirement 2: Fix Window Cutoff Bug with Stability Filter
+    # ignore runs where lastUpdated > now() - stability_window (default 10m)
+    now_utc = datetime.now(timezone.utc)
+    stability_minutes = 10
+    stability_threshold = now_utc - timedelta(minutes=stability_minutes)
+    
+    stable_runs = []
+    for run in runs:
+        last_updated_str = run.get("lastUpdated")
+        if not last_updated_str: continue
+        
+        last_updated = pd.to_datetime(last_updated_str, utc=True)
+        if last_updated <= stability_threshold:
+            stable_runs.append(run)
+        else:
+            if ADF_DEBUG_MODE:
+                print(f"[ADF Ingest] Skipping unstable run {run.get('runId')} (Updated: {last_updated_str})")
+    
+    print(f"[ADF Ingest] Processing {len(stable_runs)} stable runs (Filtered by {stability_minutes}m stability window).")
 
     # Pipeline Definition Cache
     pipeline_cache = {}
@@ -97,28 +116,34 @@ def fetch_adf_pipeline_activity_runs(config, start_iso: str = None, end_iso: str
 
     all_facts = []
 
-    for run in runs:
+    for run in stable_runs:
         run_id = run.get("runId")
         pipeline_name = run.get("pipelineName")
         run_start = run.get("runStart")
         status = run.get("status")
         
+        # Requirement 1 & 9: Telemetry & Logging
+        invoked_by = run.get("invokedBy", {})
+        run_type = invoked_by.get("invokedByType", "Manual")
+        last_updated = run.get("lastUpdated")
+        
+        print(f"[ADF] Detected pipeline run: {pipeline_name} | {run_id} | {run_type} | {status}")
+        
+        # Determine Display Trigger Type (Requirement: Manual, Schedule, Tumbling, Event)
+        it = invoked_by.get("invokedByType", "Manual")
+        trigger_name = invoked_by.get("name")
+        
+        if it == "PipelineReturnValue": trigger_type = "Pipeline"
+        elif it == "ScheduleTrigger": trigger_type = "Schedule"
+        elif it == "TumblingWindowTrigger": trigger_type = "TumblingWindow"
+        elif it == "BlobEventsTrigger" or it == "CustomEventsTrigger": trigger_type = "Event"
+        elif trigger_name and trigger_name != "Manual": trigger_type = "Trigger"
+        else: trigger_type = "Manual"
+        
         # Fetch pipeline definition for source mapping
         pipe_def = _get_pipeline_definition(pipeline_name)
         activity_configs = {a['name']: a for a in pipe_def.get('properties', {}).get('activities', [])} if pipe_def else {}
 
-        # Extract Trigger Type (Requirement 8)
-        invoked_by = run.get("invokedBy", {})
-        trigger_name = invoked_by.get("name")
-        it = invoked_by.get("invokedByType", "Manual")
-        
-        if it == "PipelineReturnValue": trigger_type = "Pipeline"
-        elif it == "ScheduleTrigger": trigger_type = "Schedule"
-        elif trigger_name and trigger_name != "Manual": trigger_type = "Trigger"
-        else: trigger_type = "Manual"
-        
-        if invoked_by.get("pipelineName"): trigger_type = "Pipeline"
-        
         # 2. Query Activity Runs
         activity_url = f"{base_url}/pipelineruns/{run_id}/queryActivityRuns?api-version=2018-06-01"
         act_payload = {"lastUpdatedAfter": start_iso, "lastUpdatedBefore": end_iso}
@@ -137,56 +162,93 @@ def fetch_adf_pipeline_activity_runs(config, start_iso: str = None, end_iso: str
             act_input = act.get("input") or {}
             act_status = act.get("status")
 
-            # Extract Sources from Pipeline Definition & Activity Log
-            sources = []
-            notebook_path = None
-            config = activity_configs.get(act_name, {})
-            
-            # A. Check Inputs in Config
-            for inp in config.get("inputs", []):
-                ds_name = inp.get("referenceName")
-                if ds_name:
-                    # Try to find type from act_input or use generic
-                    s_type = _derive_system(act_input.get("source", {}).get("type"))
-                    sources.append(f"{s_type}:{ds_name}")
-
-            # B. Check Lookup/GetMetadata specific sources
-            if act_type in ["Lookup", "GetMetadata"]:
-                ds = config.get("typeProperties", {}).get("dataset", {})
-                ds_name = ds.get("referenceName")
-                if ds_name:
-                    sources.append(f"Metadata:{ds_name}")
-
-            # C. Check for direct notebook path in config
-            if act_type == "DatabricksNotebook":
-                notebook_path = config.get("typeProperties", {}).get("notebookPath")
-
-            # Extract job_run_id from Databricks activities
+            # Priority-based Extraction (Requirement 1, 2, 3)
             job_run_id = None
             if "Databricks" in act_type:
+                # 1. Direct output.runId
                 job_run_id = act_output.get("runId")
+                
+                # 2. Parse from runPageUrl
+                if not job_run_id:
+                    url = act_output.get("runPageUrl")
+                    if url:
+                        job_run_id = normalize_run_id(url)
+                
+                # 3. Parse from error message
+                if not job_run_id:
+                    err_msg = act_output.get("error", {}).get("message", "")
+                    if "adb-" in err_msg and "/run/" in err_msg:
+                        job_run_id = normalize_run_id(err_msg)
+                
+                # Normalize (Requirement 4)
+                job_run_id = normalize_run_id(job_run_id)
+
+                if not job_run_id:
+                    print(f"[ADF Ingest] WARNING: Activity '{act_name}' (ID: {act.get('activityRunId')}) missing runId. Observability preserved.")
 
             fact = {
                 "pipeline_name": pipeline_name,
-                "pipeline_run_id": run_id,
+                "pipeline_run_id": run_id, # Normalized later
                 "pipeline_start": run_start,
-                "pipeline_status": status,
+                "last_updated": last_updated,
+                "invoked_by": run_type,
                 "trigger_type": trigger_type,
                 "activity_name": act_name,
                 "activity_type": act_type,
-                "job_run_id": job_run_id,
-                "notebook_path": notebook_path,
+                "activity_run_id": act.get("activityRunId"),
                 "activity_status": act_status,
-                "error_message": act_output.get("error", {}).get("message") or act_output.get("runError", {}).get("message") or act_output.get("failureMessage"),
-                "sources": list(set(sources)), # Deduplicate
+                "job_run_id": job_run_id, # Already normalized string or None
+                "notebook_path": activity_configs.get(act_name, {}).get("typeProperties", {}).get("notebookPath"),
+                "error_message": act_output.get("error", {}).get("message"),
+                "sources": [],
                 "start_time": act.get("activityRunStart"),
-                "end_time": act.get("activityRunEnd")
+                "end_time": act.get("activityRunEnd"),
+                "window_start": act_input.get("windowStartTime"),
+                "window_end": act_input.get("windowEndTime")
             }
             all_facts.append(fact)
 
             if job_run_id:
                 print(f"[ADF Ingest] Linked ADF Activity '{act_name}' → Databricks Job Run '{job_run_id}'")
-            if sources:
-                print(f"[ADF Ingest] Activity '{act_name}' Sources: {', '.join(sources)}")
 
-    return pd.DataFrame(all_facts)
+    # Return CLEAN DataFrame
+    df = pd.DataFrame(all_facts)
+    if not df.empty:
+        df['job_run_id'] = df['job_run_id'].apply(normalize_run_id)
+        df['pipeline_run_id'] = df['pipeline_run_id'].apply(normalize_run_id)
+    
+    return df
+
+def list_all_pipelines(config):
+    """Fetches a list of all pipeline names in the factory."""
+    token = config.get("bearer_token")
+    sub = config.get("subscription_id")
+    rg = config.get("resource_group")
+    factory = config.get("factory_name")
+    
+    if not token or not sub: return []
+    
+    url = f"https://management.azure.com/subscriptions/{sub}/resourceGroups/{rg}/providers/Microsoft.DataFactory/factories/{factory}/pipelines?api-version=2018-06-01"
+    headers = {"Authorization": f"Bearer {token}"}
+    
+    try:
+        response = requests.get(url, headers=headers, timeout=10)
+        response.raise_for_status()
+        return [p['name'] for p in response.json().get('value', [])]
+    except:
+        return []
+def get_pipeline_run(config, run_id: str):
+    """Fetches a specific pipeline run by ID (Fast lookup)."""
+    sub = config.get("subscription_id")
+    rg = config.get("resource_group")
+    factory = config.get("factory_name")
+    
+    try:
+        token = get_bearer_token(config)
+        url = f"https://management.azure.com/subscriptions/{sub}/resourceGroups/{rg}/providers/Microsoft.DataFactory/factories/{factory}/pipelineruns/{run_id}?api-version=2018-06-01"
+        resp = requests.get(url, headers={"Authorization": f"Bearer {token}"}, timeout=10)
+        resp.raise_for_status()
+        return resp.json()
+    except Exception as e:
+        # print(f"[ADF Ingest] Error fetching run {run_id}: {e}")
+        return None

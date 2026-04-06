@@ -1,0 +1,266 @@
+[
+    {
+        "job_run_id": "297404276783631",
+        "table_name": "lineage_poc.sla_gold.gold_order_table",
+        "pipeline": "sla_sales_data_ingestion_pipeline",
+        "activity": "Job",
+        "downstream_tables": [],
+        "failure_bucket": "Freshness Breach",
+        "rca_summary": "Data is 332 mins old (SLO: 20 mins). Last write: 2026-02-12 03:46:48.279000+00:00.",
+        "proposed_fix": "The sla_sales_data_ingestion_pipeline Job has failed due to an Unknown Error. To resolve this issue, we need to investigate the root cause of the error. Based on the provided context, it appears that the error is related to the freshness breach of the gold_order_table in the lineage_poc.sla_gold schema. We will attempt to resolve this by checking the table's schema and data for any inconsistencies or issues that may be causing the pipeline to fail.",
+        "pr_stub": {
+            "manual_action": "Manually investigate the pipeline logs to identify the root cause of the Unknown Error. Check the table's schema and data for any inconsistencies or issues that may be causing the pipeline to fail. If necessary, update the table's schema or data to resolve the issue."
+        }
+    },
+    {
+        "job_run_id": "773826329122086",
+        "table_name": "lineage_poc.sla_silver.sales_order_table",
+        "pipeline": "Customer_ingestion_pipeline",
+        "activity": "StandaloneRun",
+        "downstream_tables": [
+            "lineage_poc.sla_gold.gold_order_table"
+        ],
+        "failure_bucket": "Freshness Breach",
+        "rca_summary": "Data is 332 mins old (SLO: 20 mins). Last write: 2026-02-12 03:46:16.849000+00:00.",
+        "proposed_fix": "To resolve the pipeline failure due to the 'Freshness Breach' in the 'Customer_ingestion_pipeline' / 'StandaloneRun', we need to investigate the root cause of the issue. Since the error is 'Unknown Error', we'll assume it's related to data freshness. We'll provide a fix based on this assumption.",
+        "pr_stub": {
+            "manual_action": "Check the pipeline's schedule and ensure it's running as expected. Verify that the data is being ingested within the expected time frame. If the issue persists, check the cluster configuration and adjust the settings as needed. For example, you can try increasing the batch size or adjusting the retry policy."
+        }
+    },
+    {
+        "job_run_id": "N/A",
+        "table_name": "lineage_poc.sla_customer_gold.agg_regional_summary",
+        "pipeline": "Unknown",
+        "activity": "ExternalOperation",
+        "downstream_tables": [],
+        "failure_bucket": "Freshness Breach",
+        "rca_summary": "Data is 4655 mins old (SLO: 60 mins). Last write: 2026-02-08 13:20:54.565000+00:00.",
+        "proposed_fix": "The pipeline failure is due to a Freshness Breach error in the Unknown ExternalOperation task. To resolve this, we need to investigate the cause of the freshness breach and implement a fix accordingly.",
+        "pr_stub": {
+            "manual_action": "Check the pipeline logs for the Unknown ExternalOperation task to identify the root cause of the freshness breach. If the issue is due to a data quality problem, update the data in the lineage_poc.sla_customer_gold.agg_regional_summary table to ensure it meets the freshness requirements. If the issue is due to a schema drift, update the table schema to match the expected format. If the issue is due to an integration problem, retry the pipeline or check the integration configuration for any issues."
+        }
+    },
+    {
+        "job_run_id": "N/A",
+        "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+        "pipeline": "Unknown",
+        "activity": "ExternalOperation",
+        "downstream_tables": [],
+        "failure_bucket": "Freshness Breach",
+        "rca_summary": "Data is 55 mins old (SLO: 20 mins). Last write: 2026-02-12 08:23:30.699000+00:00.",
+        "proposed_fix": "The pipeline failure is due to a freshness breach in the 'customer_gold' table. To resolve this issue, we need to investigate the root cause and implement a fix accordingly.",
+        "pr_stub": {
+            "manual_action": "Check the pipeline logs for the 'Unknown Error' and investigate the cause of the freshness breach. If the issue is due to a data quality problem, update the 'customer_gold' table with the correct data. If the issue is due to an integration problem, check the connection to the external operation and retry the pipeline."
+        }
+    },
+    {
+        "job_run_id": "N/A",
+        "table_name": "lineage_poc.sla_customer_gold.dim_customer",
+        "pipeline": "Unknown",
+        "activity": "ExternalOperation",
+        "downstream_tables": [],
+        "failure_bucket": "Freshness Breach",
+        "rca_summary": "Data is 4655 mins old (SLO: 60 mins). Last write: 2026-02-08 13:20:47.645000+00:00.",
+        "proposed_fix": "The pipeline failure is due to a freshness breach in the 'Unknown / ExternalOperation' task. The error is unknown, but the table 'lineage_poc.sla_customer_gold.dim_customer' is affected. To resolve this issue, we need to investigate the root cause and apply the necessary fix.",
+        "pr_stub": {
+            "manual_action": "Retry the 'Unknown / ExternalOperation' task after verifying the external system's availability and connectivity. If the issue persists, investigate the task's configuration and dependencies to identify the root cause."
+        }
+    },
+    {
+        "job_run_id": "N/A",
+        "table_name": "lineage_poc.sla_customer_gold.dim_region",
+        "pipeline": "Unknown",
+        "activity": "ExternalOperation",
+        "downstream_tables": [],
+        "failure_bucket": "Freshness Breach",
+        "rca_summary": "Data is 4655 mins old (SLO: 60 mins). Last write: 2026-02-08 13:20:49.786000+00:00.",
+        "proposed_fix": "The pipeline failure is due to a freshness breach in the 'Unknown / ExternalOperation' pipeline. The error is unknown, but the table 'lineage_poc.sla_customer_gold.dim_region' is affected. To resolve this issue, we need to investigate the pipeline and table further to determine the root cause.",
+        "pr_stub": {
+            "manual_action": "Retry the pipeline after checking the pipeline logs for any errors or issues. If the issue persists, investigate the 'Unknown / ExternalOperation' pipeline and the 'lineage_poc.sla_customer_gold.dim_region' table to determine the root cause of the freshness breach."
+        }
+    },
+    {
+        "job_run_id": "N/A",
+        "table_name": "lineage_poc.sla_customer_gold.fact_customer_metrics",
+        "pipeline": "Unknown",
+        "activity": "ExternalOperation",
+        "downstream_tables": [],
+        "failure_bucket": "Freshness Breach",
+        "rca_summary": "Data is 4655 mins old (SLO: 60 mins). Last write: 2026-02-08 13:20:52.260000+00:00.",
+        "proposed_fix": "The pipeline failure is due to a freshness breach in the 'fact_customer_metrics' table. To resolve this issue, we need to investigate the root cause and implement a fix accordingly.",
+        "pr_stub": {
+            "manual_action": "Check the pipeline logs for the 'Unknown Error' and verify if the 'ExternalOperation' task is running successfully. If not, check the task configuration and retry the pipeline. If the issue persists, investigate the table schema and data quality issues."
+        }
+    },
+    {
+        "job_run_id": "N/A",
+        "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+        "pipeline": "Unknown",
+        "activity": "ExternalOperation",
+        "downstream_tables": [
+            "lineage_poc.sla_customer_gold.customer_gold"
+        ],
+        "failure_bucket": "Freshness Breach",
+        "rca_summary": "Data is 56 mins old (SLO: 20 mins). Last write: 2026-02-12 08:22:48.268000+00:00.",
+        "proposed_fix": "The pipeline failure is due to a freshness breach in the 'customer_silver' table. This could be caused by a variety of issues such as data quality problems, schema drift, or integration issues. To resolve this, we need to investigate the root cause and apply the necessary fix.",
+        "pr_stub": {
+            "manual_action": "Retry the pipeline after checking the pipeline logs for any errors or issues. If the issue persists, investigate the data quality, schema, and integration of the 'customer_silver' table to identify the root cause."
+        }
+    },
+    {
+        "job_run_id": "720857835076260",
+        "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+        "pipeline": "MANUAL",
+        "activity": "ManualRun",
+        "downstream_tables": [],
+        "failure_bucket": "Integration / Connectivity Issue",
+        "rca_summary": "The customer bronze pipeline failed due to a workload failure, causing all downstream tasks to be skipped. This resulted in a potential delay in data processing and analysis for business decision-making.",
+        "proposed_fix": "The task 'customer_bronze' failed due to an integration/connectivity issue, causing all downstream tasks to be skipped. To resolve this, we need to investigate and fix the integration issue. If the issue is intermittent, we can consider implementing a retry mechanism to handle failures.",
+        "pr_stub": {
+            "manual_action": "Manually investigate and resolve the integration issue. If the issue is intermittent, consider implementing a retry mechanism in the pipeline to handle failures. This can be done by adding a retry policy to the 'ManualRun' task in the pipeline."
+        }
+    },
+    {
+        "job_run_id": "720857835076260",
+        "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+        "pipeline": "MANUAL",
+        "activity": "ManualRun",
+        "downstream_tables": [
+            "lineage_poc.sla_customer_gold.customer_gold"
+        ],
+        "failure_bucket": "Integration / Connectivity Issue",
+        "rca_summary": "The customer bronze pipeline failed due to a workload failure, causing all downstream tasks to be skipped. This resulted in a potential delay in data processing and analysis for business decision-making.",
+        "proposed_fix": "The task 'customer_bronze' failed due to an integration/connectivity issue. To resolve this, we need to investigate the root cause of the failure and take corrective action.",
+        "pr_stub": {
+            "manual_action": "Manually investigate the integration issue and take the following steps:\n1. Check the connection to the source system.\n2. Verify that the credentials are correct.\n3. Ensure that the data is being pulled correctly from the source system.\n4. If the issue persists, try retrying the task or escalating to the development team for further assistance."
+        }
+    },
+    {
+        "job_run_id": "619319212560711",
+        "table_name": "lineage_poc.sla_gold.gold_order_table",
+        "pipeline": "MANUAL",
+        "activity": "ManualRun",
+        "downstream_tables": [],
+        "failure_bucket": "Unknown",
+        "rca_summary": "No RCA available.",
+        "proposed_fix": "The pipeline failure is due to an unknown error in the MANUAL / ManualRun task. To resolve this issue, we need to investigate further and provide a more specific fix based on the failure bucket.",
+        "pr_stub": {
+            "manual_action": "Please investigate the failure bucket and provide more information about the error. Based on the failure bucket, the following actions can be taken:",
+            "failure_buckets": {
+                "Schema Drift": "ALTER TABLE lineage_poc.sla_gold.gold_order_table RENAME COLUMN old_column_name TO new_column_name;",
+                "Data Quality": "UPDATE lineage_poc.sla_gold.gold_order_table SET column_name = 'new_value' WHERE condition;",
+                "Integration": "Please check the integration settings and retry the pipeline. If the issue persists, please provide more information about the error."
+            }
+        }
+    },
+    {
+        "job_run_id": "445852642752483",
+        "table_name": "lineage_poc.sla_gold.gold_order_table",
+        "pipeline": "MANUAL",
+        "activity": "ManualRun",
+        "downstream_tables": [],
+        "failure_bucket": "Integration / Connectivity Issue",
+        "rca_summary": "A platform-level or connectivity failure (e.g., cluster shutdown, missing file, or timeout) interrupted execution.",
+        "proposed_fix": "The pipeline failed due to an integration issue with the sla_silver task. The task was terminated by the user, which caused all downstream tasks to be skipped. To resolve this issue, we need to re-run the sla_silver task and ensure that it completes successfully before proceeding with the downstream tasks.",
+        "pr_stub": {
+            "manual_action": "Re-run the sla_silver task manually and ensure that it completes successfully before proceeding with the downstream tasks. You can do this by re-triggering the task in the pipeline or by running it manually through the UI."
+        }
+    },
+    {
+        "job_run_id": "201525012023599",
+        "table_name": "lineage_poc.sla_silver.sales_order_table",
+        "pipeline": "MANUAL",
+        "activity": "ManualRun",
+        "downstream_tables": [
+            "lineage_poc.sla_gold.gold_order_table"
+        ],
+        "failure_bucket": "Integration / Connectivity Issue",
+        "rca_summary": "The data pipeline run was cancelled by a user, potentially disrupting the sales order data processing and impacting business insights. This may be due to a manual intervention or a user error, requiring further investigation to prevent future disruptions.",
+        "proposed_fix": "The pipeline failure is due to a manual cancellation by the user. To resolve this issue, we need to identify the root cause and implement a retry mechanism or modify the pipeline to handle user cancellations more robustly.",
+        "pr_stub": {
+            "manual_action": "Review the pipeline logs to determine the exact cause of the cancellation and implement a retry mechanism or modify the pipeline to handle user cancellations more robustly. This can be achieved by adding a retry policy or implementing a more robust cancellation handling mechanism."
+        }
+    },
+    {
+        "job_run_id": "676957152761529",
+        "table_name": "lineage_poc.sla_silver.sales_order_table",
+        "pipeline": "sla_sales_data_ingestion_pipeline",
+        "activity": "Job",
+        "downstream_tables": [
+            "lineage_poc.sla_gold.gold_order_table"
+        ],
+        "failure_bucket": "Unknown",
+        "rca_summary": "No RCA available.",
+        "proposed_fix": "AI Generation Failed: Invalid control character at: line 4 column 144 (char 378)",
+        "pr_stub": {}
+    },
+    {
+        "job_run_id": "1054077094595166",
+        "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+        "pipeline": "MANUAL",
+        "activity": "ManualRun",
+        "downstream_tables": [],
+        "failure_bucket": "Unknown",
+        "rca_summary": "No RCA available.",
+        "proposed_fix": "The pipeline failure is due to an unknown error in the MANUAL / ManualRun task. To resolve this issue, we need to investigate further and provide a concrete fix.",
+        "pr_stub": {
+            "manual_action": "Please investigate the error logs for the MANUAL / ManualRun task and check the lineage_poc.sla_customer_gold.customer_gold table for any data inconsistencies or schema drift. If the issue persists, try restarting the pipeline or contact the development team for further assistance."
+        }
+    },
+    {
+        "job_run_id": "1054077094595166",
+        "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+        "pipeline": "MANUAL",
+        "activity": "ManualRun",
+        "downstream_tables": [
+            "lineage_poc.sla_customer_gold.customer_gold"
+        ],
+        "failure_bucket": "Unknown",
+        "rca_summary": "No RCA available.",
+        "proposed_fix": "The pipeline failure is due to an unknown error in the MANUAL/ManualRun task. To resolve this issue, we need to investigate further and apply a fix based on the root cause.",
+        "pr_stub": {
+            "manual_action": "Please investigate the pipeline logs and error messages to determine the root cause of the failure. Once identified, apply the necessary fix to the MANUAL/ManualRun task."
+        }
+    },
+    {
+        "job_run_id": "1054077094595166",
+        "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+        "pipeline": "MANUAL",
+        "activity": "ManualRun",
+        "downstream_tables": [],
+        "failure_bucket": "Data Quality Issue",
+        "rca_summary": "The pipeline failed to produce expected output, resulting in a data quality issue that may impact downstream processes. This issue likely stems from a problem with the data transformation or processing step in the pipeline.",
+        "proposed_fix": "The pipeline failed due to a data quality issue where the manual job succeeded but produced zero output rows. This suggests that the data processing or transformation steps may have failed or resulted in an empty output. To fix this, we need to investigate the data processing steps and ensure that they are correctly configured and producing the expected output.",
+        "pr_stub": {
+            "sql": "SELECT * FROM lineage_poc.sla_customer_gold.customer_gold WHERE 1=0 LIMIT 1; -- This query will return an empty result set if the table is empty. If it returns an error, then the table schema may be incorrect."
+        }
+    },
+    {
+        "job_run_id": "1054077094595166",
+        "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+        "pipeline": "MANUAL",
+        "activity": "ManualRun",
+        "downstream_tables": [
+            "lineage_poc.sla_customer_gold.customer_gold"
+        ],
+        "failure_bucket": "Data Quality Issue",
+        "rca_summary": "The pipeline failed to produce expected output, resulting in a data quality issue that may impact downstream processes. This issue likely stems from a problem with the data transformation or processing step in the pipeline.",
+        "proposed_fix": "The pipeline failed due to a data quality issue where the manual job succeeded but produced zero output rows. This indicates that the data transformation or filtering logic in the manual job is incorrect. We need to investigate and fix the logic to ensure that the expected tables are written with the correct data.",
+        "pr_stub": {
+            "sql": "SELECT * INTO lineage_poc.sla_customer_silver.customer_silver FROM (SELECT * FROM your_source_table) AS src WHERE your_filter_condition;"
+        }
+    },
+    {
+        "job_run_id": "1122659140106511",
+        "table_name": "lineage_poc.sla_gold.gold_order_table",
+        "pipeline": "sla_sales_data_ingestion_pipeline",
+        "activity": "Job",
+        "downstream_tables": [],
+        "failure_bucket": "Data Quality Issue",
+        "rca_summary": "The data pipeline failed to produce expected output rows, resulting in incomplete sales data. This issue likely stems from a problem with data processing or transformation within the pipeline.",
+        "proposed_fix": "The pipeline failed to produce any output rows due to a data quality issue. This could be caused by incorrect data types, missing values, or invalid data. We need to investigate and fix the data quality issue in the 'lineage_poc.sla_gold.gold_order_table' table.",
+        "pr_stub": {
+            "sql": "SELECT * FROM lineage_poc.sla_gold.gold_order_table LIMIT 10;"
+        }
+    }
+]

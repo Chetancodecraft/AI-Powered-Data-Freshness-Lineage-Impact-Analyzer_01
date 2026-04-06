@@ -1,0 +1,7 @@
+{
+    "default_slo_minutes": 60,
+    "overrides": {
+        "lineage_poc.sla_gold.gold_order_table": 30,
+        "lineage_poc.sla_silver.sales_order_table": 120
+    }
+}

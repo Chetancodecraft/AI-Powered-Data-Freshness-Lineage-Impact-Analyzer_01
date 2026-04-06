@@ -1,0 +1,5504 @@
+[
+  {
+    "task_run_id": "efecc8d2-c82e-49d3-86ef-318e34906127",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-13T15:48:32.189Z",
+    "source_table": null
+  },
+  {
+    "task_run_id": "efecc8d2-c82e-49d3-86ef-318e34906127",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-13T15:48:10.070Z",
+    "source_table": "devops_catalog.docs.knowledge_base"
+  },
+  {
+    "task_run_id": "efecc8d2-c82e-49d3-86ef-318e34906127",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-13T15:48:08.357Z",
+    "source_table": null
+  },
+  {
+    "task_run_id": "",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-13T15:48:03.768Z",
+    "source_table": null
+  },
+  {
+    "task_run_id": "89491334-ab0c-4137-adee-e82a33d1429c",
+    "table_name": "devops_catalog.docs.knowledge_base",
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-13T14:44:06.788Z",
+    "source_table": null
+  },
+  {
+    "task_run_id": "89491334-ab0c-4137-adee-e82a33d1429c",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-13T14:44:03.608Z",
+    "source_table": "devops_catalog.docs.knowledge_base"
+  },
+  {
+    "task_run_id": "c8342d24-9c7d-4340-b6a6-fb4e5fa2cbe8",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-13T14:42:52.883Z",
+    "source_table": "devops_catalog.docs.knowledge_base"
+  },
+  {
+    "task_run_id": "c8342d24-9c7d-4340-b6a6-fb4e5fa2cbe8",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-13T14:42:50.528Z",
+    "source_table": null
+  },
+  {
+    "task_run_id": "",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-13T14:42:45.548Z",
+    "source_table": null
+  },
+  {
+    "task_run_id": "952726d3-1530-4165-8483-ec53d3949ba0",
+    "table_name": "devops_catalog.docs.knowledge_base",
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-13T14:40:27.104Z",
+    "source_table": null
+  },
+  {
+    "task_run_id": "1320d695-5f7a-452f-9e72-ec2ea7602835",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-13T14:40:04.818Z",
+    "source_table": "devops_catalog.docs.knowledge_base"
+  },
+  {
+    "task_run_id": "ce46d48c-d280-4f56-8c6e-c46a978086b8",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-13T14:36:40.968Z",
+    "source_table": "devops_catalog.docs.knowledge_base"
+  },
+  {
+    "task_run_id": "651275248011859",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T10:15:39.183Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "651275248011859",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T10:15:29.490Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "651275248011859",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T10:15:27.962Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "651275248011859",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T10:15:04.547Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "651275248011859",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T10:15:04.419Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "651275248011859",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T10:14:57.067Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "651275248011859",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T10:14:56.376Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "651275248011859",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T10:14:55.566Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "651275248011859",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T10:14:54.870Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "651275248011859",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T10:14:53.963Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "651275248011859",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T10:14:52.850Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "651275248011859",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T10:14:51.806Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "651275248011859",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T10:14:34.418Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "992930997691463",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T09:15:29.426Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "992930997691463",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T09:15:22.728Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "992930997691463",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T09:15:21.486Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "992930997691463",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T09:15:04.397Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "992930997691463",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T09:15:04.154Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "992930997691463",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T09:14:57.158Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "992930997691463",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T09:14:56.418Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "992930997691463",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T09:14:55.890Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "992930997691463",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T09:14:54.986Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "992930997691463",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T09:14:53.948Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "992930997691463",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T09:14:52.779Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "992930997691463",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T09:14:51.649Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "992930997691463",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T09:14:34.209Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "890804423766491",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:20:38.922Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "890804423766491",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:20:32.823Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "890804423766491",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:20:31.788Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "890804423766491",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:20:11.828Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "890804423766491",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:20:11.688Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "890804423766491",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:20:04.659Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "890804423766491",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:20:03.702Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "890804423766491",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:19:40.051Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1054352442228745",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:15:32.163Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "1054352442228745",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:15:24.723Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "1054352442228745",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:15:23.173Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "1054352442228745",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:15:01.108Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054352442228745",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:15:00.966Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054352442228745",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:14:55.615Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054352442228745",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:14:54.729Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054352442228745",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:14:53.778Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054352442228745",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:14:53.097Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054352442228745",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:14:52.224Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054352442228745",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:14:51.014Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054352442228745",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:14:49.934Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054352442228745",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T08:14:32.537Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "10741da2-83f1-4df7-8aaf-840cf85b73fa",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-13T07:55:39.101Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "10741da2-83f1-4df7-8aaf-840cf85b73fa",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-13T07:55:38.940Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "10741da2-83f1-4df7-8aaf-840cf85b73fa",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-13T07:55:36.752Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "10741da2-83f1-4df7-8aaf-840cf85b73fa",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-13T07:55:35.874Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "ab4b0acb-4615-44b9-a4cf-ccd75e282dbe",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-13T07:55:30.749Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "ab4b0acb-4615-44b9-a4cf-ccd75e282dbe",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-13T07:55:30.474Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "ab4b0acb-4615-44b9-a4cf-ccd75e282dbe",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-13T07:55:26.637Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "ab4b0acb-4615-44b9-a4cf-ccd75e282dbe",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-13T07:55:25.624Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "6533a793-31dd-48aa-9af0-290d5f8381e4",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-13T07:55:15.836Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "dbc24b4d-abcc-40d0-b8f7-889d46f76d0b",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-13T07:54:57.286Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "346807678679923",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T07:52:21.151Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "346807678679923",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T07:51:59.264Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "55585504928889",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T07:15:29.237Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "55585504928889",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T07:15:23.013Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "55585504928889",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T07:15:21.519Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "55585504928889",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T07:14:59.063Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "55585504928889",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T07:14:58.918Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "55585504928889",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T07:14:53.815Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "55585504928889",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T07:14:53.078Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "55585504928889",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T07:14:52.288Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "55585504928889",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T07:14:51.534Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "55585504928889",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T07:14:50.571Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "55585504928889",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T07:14:49.522Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "55585504928889",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T07:14:48.600Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "55585504928889",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T07:14:31.941Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "64ca49a5-6ae7-4d6f-8d62-110b9e664ecf",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-13T06:59:41.768Z",
+    "source_table": null
+  },
+  {
+    "task_run_id": "64ca49a5-6ae7-4d6f-8d62-110b9e664ecf",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-13T06:59:34.062Z",
+    "source_table": "devops_catalog.docs.knowledge_base"
+  },
+  {
+    "task_run_id": "64ca49a5-6ae7-4d6f-8d62-110b9e664ecf",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-13T06:59:30.400Z",
+    "source_table": "devops_catalog.docs.knowledge_base"
+  },
+  {
+    "task_run_id": "64ca49a5-6ae7-4d6f-8d62-110b9e664ecf",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-13T06:59:28.913Z",
+    "source_table": null
+  },
+  {
+    "task_run_id": "25136677957501",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T06:15:31.482Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "25136677957501",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T06:15:23.999Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "25136677957501",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T06:15:22.551Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "25136677957501",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T06:15:04.816Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "25136677957501",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T06:15:04.609Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "25136677957501",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T06:14:59.101Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "25136677957501",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T06:14:58.272Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "25136677957501",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T06:14:57.775Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "25136677957501",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T06:14:56.937Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "25136677957501",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T06:14:55.999Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "25136677957501",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T06:14:54.845Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "25136677957501",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T06:14:53.883Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "25136677957501",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T06:14:36.791Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "675222146253782",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T05:15:29.325Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "675222146253782",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T05:15:21.782Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "675222146253782",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T05:15:20.348Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "675222146253782",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T05:14:59.247Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "675222146253782",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T05:14:59.090Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "675222146253782",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T05:14:53.549Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "675222146253782",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T05:14:52.739Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "675222146253782",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T05:14:52.234Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "675222146253782",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T05:14:51.339Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "675222146253782",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T05:14:50.523Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "675222146253782",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T05:14:49.451Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "675222146253782",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T05:14:48.394Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "675222146253782",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T05:14:33.754Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "933904564488835",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T04:15:37.389Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "933904564488835",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T04:15:29.699Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "933904564488835",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T04:15:28.341Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "933904564488835",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T04:15:07.233Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "933904564488835",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T04:15:07.088Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "933904564488835",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T04:15:00.304Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "933904564488835",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T04:14:59.481Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "933904564488835",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T04:14:58.993Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "933904564488835",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T04:14:58.357Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "933904564488835",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T04:14:57.296Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "933904564488835",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T04:14:56.179Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "933904564488835",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T04:14:55.196Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "933904564488835",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T04:14:33.201Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "549306706397514",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T03:15:28.055Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "549306706397514",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T03:15:21.763Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "549306706397514",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T03:15:20.405Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "549306706397514",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T03:15:01.855Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "549306706397514",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T03:15:01.663Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "549306706397514",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T03:14:56.292Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "549306706397514",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T03:14:55.555Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "549306706397514",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T03:14:54.888Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "549306706397514",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T03:14:54.218Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "549306706397514",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T03:14:53.389Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "549306706397514",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T03:14:52.159Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "549306706397514",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T03:14:50.988Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "549306706397514",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T03:14:34.448Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "856370782614079",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T02:15:43.950Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "856370782614079",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T02:15:36.542Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "856370782614079",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T02:15:35.215Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "856370782614079",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T02:15:14.156Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "856370782614079",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T02:15:13.990Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "856370782614079",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T02:15:08.731Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "856370782614079",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T02:15:07.942Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "856370782614079",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T02:15:07.320Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "856370782614079",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T02:15:06.500Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "856370782614079",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T02:15:05.550Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "856370782614079",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T02:15:04.439Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "856370782614079",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T02:15:03.451Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "856370782614079",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T02:14:35.810Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "107676846024237",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T01:15:29.962Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "107676846024237",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T01:15:23.525Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "107676846024237",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T01:15:22.014Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "107676846024237",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T01:15:03.243Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "107676846024237",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T01:15:03.058Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "107676846024237",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T01:14:56.785Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "107676846024237",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T01:14:56.059Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "107676846024237",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T01:14:55.593Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "107676846024237",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T01:14:54.856Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "107676846024237",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T01:14:53.924Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "107676846024237",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T01:14:52.754Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "107676846024237",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T01:14:51.559Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "107676846024237",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T01:14:35.119Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "159964266620056",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T00:15:31.954Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "159964266620056",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T00:15:25.623Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "159964266620056",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T00:15:24.158Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "159964266620056",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T00:15:02.596Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "159964266620056",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T00:15:02.363Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "159964266620056",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T00:14:56.740Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "159964266620056",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T00:14:56.002Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "159964266620056",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T00:14:55.502Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "159964266620056",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T00:14:54.694Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "159964266620056",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T00:14:53.744Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "159964266620056",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T00:14:52.592Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "159964266620056",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T00:14:51.475Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "159964266620056",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-13T00:14:34.995Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "959280227958692",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T23:15:32.840Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "959280227958692",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T23:15:25.993Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "959280227958692",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T23:15:24.586Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "959280227958692",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T23:15:01.993Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "959280227958692",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T23:15:01.806Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "959280227958692",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T23:14:56.551Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "959280227958692",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T23:14:55.940Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "959280227958692",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T23:14:55.411Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "959280227958692",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T23:14:54.786Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "959280227958692",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T23:14:53.904Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "959280227958692",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T23:14:52.796Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "959280227958692",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T23:14:51.641Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "959280227958692",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T23:14:35.346Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "667426437382902",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T22:15:36.026Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "667426437382902",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T22:15:28.717Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "667426437382902",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T22:15:27.294Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "667426437382902",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T22:15:05.274Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "667426437382902",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T22:15:05.101Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "667426437382902",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T22:14:58.277Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "667426437382902",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T22:14:57.602Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "667426437382902",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T22:14:57.077Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "667426437382902",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T22:14:56.429Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "667426437382902",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T22:14:55.470Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "667426437382902",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T22:14:54.433Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "667426437382902",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T22:14:53.500Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "667426437382902",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T22:14:34.918Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "875670575481675",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T21:15:31.541Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "875670575481675",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T21:15:23.924Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "875670575481675",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T21:15:22.542Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "875670575481675",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T21:15:02.287Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "875670575481675",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T21:15:02.104Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "875670575481675",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T21:14:56.685Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "875670575481675",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T21:14:56.041Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "875670575481675",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T21:14:55.520Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "875670575481675",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T21:14:54.839Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "875670575481675",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T21:14:53.992Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "875670575481675",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T21:14:52.874Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "875670575481675",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T21:14:51.828Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "875670575481675",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T21:14:35.216Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "806743898463887",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T20:15:30.662Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "806743898463887",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T20:15:23.760Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "806743898463887",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T20:15:22.429Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "806743898463887",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T20:15:03.999Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "806743898463887",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T20:15:03.774Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "806743898463887",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T20:14:57.831Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "806743898463887",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T20:14:57.122Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "806743898463887",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T20:14:56.618Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "806743898463887",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T20:14:55.889Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "806743898463887",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T20:14:55.090Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "806743898463887",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T20:14:54.051Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "806743898463887",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T20:14:53.163Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "806743898463887",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T20:14:35.461Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "768504412311741",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T19:15:29.161Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "768504412311741",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T19:15:22.988Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "768504412311741",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T19:15:21.522Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "768504412311741",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T19:15:04.420Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "768504412311741",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T19:15:04.255Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "768504412311741",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T19:14:58.736Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "768504412311741",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T19:14:57.930Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "768504412311741",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T19:14:57.218Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "768504412311741",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T19:14:56.660Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "768504412311741",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T19:14:55.928Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "768504412311741",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T19:14:54.873Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "768504412311741",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T19:14:53.985Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "768504412311741",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T19:14:36.283Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "208545269786220",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T18:15:30.685Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "208545269786220",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T18:15:23.443Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "208545269786220",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T18:15:22.119Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "208545269786220",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T18:15:04.438Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "208545269786220",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T18:15:04.271Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "208545269786220",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T18:14:59.097Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "208545269786220",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T18:14:58.321Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "208545269786220",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T18:14:57.766Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "208545269786220",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T18:14:57.098Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "208545269786220",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T18:14:56.219Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "208545269786220",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T18:14:55.201Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "208545269786220",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T18:14:54.270Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "208545269786220",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T18:14:35.923Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "833526013636561",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T17:15:30.038Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "833526013636561",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T17:15:22.917Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "833526013636561",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T17:15:21.272Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "833526013636561",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T17:14:58.785Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "833526013636561",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T17:14:58.626Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "833526013636561",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T17:14:53.313Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "833526013636561",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T17:14:52.540Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "833526013636561",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T17:14:52.049Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "833526013636561",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T17:14:51.290Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "833526013636561",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T17:14:50.488Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "833526013636561",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T17:14:49.380Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "833526013636561",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T17:14:48.492Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "833526013636561",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T17:14:32.287Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1045102954177487",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T16:15:35.308Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "1045102954177487",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T16:15:27.460Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "1045102954177487",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T16:15:25.892Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "1045102954177487",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T16:15:03.886Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1045102954177487",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T16:15:03.733Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1045102954177487",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T16:14:57.145Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1045102954177487",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T16:14:56.357Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1045102954177487",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T16:14:55.821Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1045102954177487",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T16:14:55.010Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1045102954177487",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T16:14:54.133Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1045102954177487",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T16:14:52.974Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1045102954177487",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T16:14:51.957Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1045102954177487",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T16:14:35.764Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "915547944074412",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T15:15:28.895Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "915547944074412",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T15:15:22.726Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "915547944074412",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T15:15:21.111Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "915547944074412",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T15:14:59.478Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "915547944074412",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T15:14:59.326Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "915547944074412",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T15:14:53.869Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "915547944074412",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T15:14:53.157Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "915547944074412",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T15:14:52.627Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "915547944074412",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T15:14:52.041Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "915547944074412",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T15:14:51.122Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "915547944074412",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T15:14:49.973Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "915547944074412",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T15:14:49.046Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "915547944074412",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T15:14:32.016Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "850717158055447",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T14:15:28.726Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "850717158055447",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T14:15:22.808Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "850717158055447",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T14:15:21.347Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "850717158055447",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T14:14:57.387Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "850717158055447",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T14:14:57.235Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "850717158055447",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T14:14:51.902Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "850717158055447",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T14:14:51.064Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "850717158055447",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T14:14:50.504Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "850717158055447",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T14:14:49.708Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "850717158055447",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T14:14:48.862Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "850717158055447",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T14:14:47.784Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "850717158055447",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T14:14:46.840Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "850717158055447",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T14:14:31.753Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "427070088712101",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T13:15:37.089Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "427070088712101",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T13:15:29.775Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "427070088712101",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T13:15:28.179Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "427070088712101",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T13:15:05.581Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "427070088712101",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T13:15:05.383Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "427070088712101",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T13:14:59.884Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "427070088712101",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T13:14:59.026Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "427070088712101",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T13:14:58.576Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "427070088712101",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T13:14:57.926Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "427070088712101",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T13:14:57.047Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "427070088712101",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T13:14:55.963Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "427070088712101",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T13:14:54.983Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "427070088712101",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T13:14:33.667Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "463338873475473",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T12:15:33.548Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "463338873475473",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T12:15:26.881Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "463338873475473",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T12:15:25.156Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "463338873475473",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T12:15:07.341Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "463338873475473",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T12:15:07.194Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "463338873475473",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T12:15:01.015Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "463338873475473",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T12:15:00.223Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "463338873475473",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T12:14:59.596Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "463338873475473",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T12:14:58.789Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "463338873475473",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T12:14:57.771Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "463338873475473",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T12:14:56.579Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "463338873475473",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T12:14:55.411Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "463338873475473",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T12:14:35.739Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "336465347839200",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T11:15:39.949Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "336465347839200",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T11:15:31.882Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "336465347839200",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T11:15:30.144Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "336465347839200",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T11:15:08.446Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "336465347839200",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T11:15:08.274Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "336465347839200",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T11:15:02.248Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "336465347839200",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T11:15:01.439Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "336465347839200",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T11:15:00.724Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "336465347839200",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T11:14:59.834Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "336465347839200",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T11:14:58.821Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "336465347839200",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T11:14:57.697Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "336465347839200",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T11:14:56.578Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "336465347839200",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T11:14:33.335Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "239157228410095",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T10:15:35.587Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "239157228410095",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T10:15:28.463Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "239157228410095",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T10:15:26.838Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "239157228410095",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T10:15:06.313Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "239157228410095",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T10:15:06.161Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "239157228410095",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T10:14:58.841Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "239157228410095",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T10:14:58.032Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "239157228410095",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T10:14:57.399Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "239157228410095",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T10:14:56.577Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "239157228410095",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T10:14:54.459Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "239157228410095",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T10:14:53.231Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "239157228410095",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T10:14:52.103Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "239157228410095",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T10:14:34.352Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "773826329122086",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T09:15:47.542Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "773826329122086",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T09:15:39.281Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "773826329122086",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T09:15:37.317Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "773826329122086",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T09:15:15.861Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "773826329122086",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T09:15:15.675Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "773826329122086",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T09:15:07.029Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "773826329122086",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T09:15:05.938Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "773826329122086",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T09:15:04.889Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "773826329122086",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T09:15:03.807Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "773826329122086",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T09:15:02.386Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "773826329122086",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T09:15:00.843Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "773826329122086",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T09:14:59.584Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "773826329122086",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T09:14:36.067Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1100617478063277",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T08:23:30.699Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "1100617478063277",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T08:23:17.136Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "1100617478063277",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T08:23:14.076Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "1100617478063277",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T08:22:48.543Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1100617478063277",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T08:22:48.268Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1100617478063277",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T08:22:18.181Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1100617478063277",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T08:22:16.612Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1100617478063277",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T08:22:14.968Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1100617478063277",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T08:22:12.473Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1100617478063277",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T08:22:08.253Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1100617478063277",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T08:22:01.625Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1100617478063277",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T08:21:52.201Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1100617478063277",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T08:21:20.477Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "6d8ddef3-7954-4aff-900b-ebee0927ce47",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-12T07:50:29.633Z",
+    "source_table": null
+  },
+  {
+    "task_run_id": "6d8ddef3-7954-4aff-900b-ebee0927ce47",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-12T07:50:21.222Z",
+    "source_table": "devops_catalog.docs.knowledge_base"
+  },
+  {
+    "task_run_id": "6d8ddef3-7954-4aff-900b-ebee0927ce47",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-12T07:50:16.705Z",
+    "source_table": "devops_catalog.docs.knowledge_base"
+  },
+  {
+    "task_run_id": "6d8ddef3-7954-4aff-900b-ebee0927ce47",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-12T07:50:14.995Z",
+    "source_table": null
+  },
+  {
+    "task_run_id": "717169614672813",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:40:10.358Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "717169614672813",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:39:46.393Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T07:30:53.318Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "155145878780434",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:27:10.387Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "155145878780434",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:26:46.850Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T07:15:57.947Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "657563334534831",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:15:47.956Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "657563334534831",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:15:39.606Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "657563334534831",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:15:37.621Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "657563334534831",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:15:11.548Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "657563334534831",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:15:11.287Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "657563334534831",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:15:03.878Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "657563334534831",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:15:02.863Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "657563334534831",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:15:02.067Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "657563334534831",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:15:01.060Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "657563334534831",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:14:59.536Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "657563334534831",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:14:57.916Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "657563334534831",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:14:56.733Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "657563334534831",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:14:35.043Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "528722025167160",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:14:13.461Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "528722025167160",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:13:48.986Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "712264645074474",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:01:23.519Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T07:01:19.512Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "712264645074474",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T07:00:57.509Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1045989730411000",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:48:10.987Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1045989730411000",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:47:47.302Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T06:45:38.800Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "322140421001413",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:35:05.557Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "322140421001413",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:34:41.962Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T06:30:50.431Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1094628025338682",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:22:08.264Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1094628025338682",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:21:43.438Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "952366453596893",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:15:53.983Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T06:15:47.285Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "952366453596893",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:15:44.355Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "952366453596893",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:15:42.103Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "952366453596893",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:15:13.670Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "952366453596893",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:15:13.427Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "952366453596893",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:15:06.090Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "952366453596893",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:15:04.881Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "952366453596893",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:15:04.012Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "952366453596893",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:15:02.711Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "952366453596893",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:15:01.047Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "952366453596893",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:14:59.093Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "952366453596893",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:14:57.811Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "952366453596893",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:14:34.710Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "51164585033817",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:09:12.181Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "51164585033817",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T06:08:48.094Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T06:00:55.340Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1022979827773639",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:56:21.103Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1022979827773639",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:55:57.098Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T05:45:46.264Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "324984326497179",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:43:29.245Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "324984326497179",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:43:03.836Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T05:30:44.298Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "889162415383454",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:30:23.905Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "889162415383454",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:29:55.817Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "992375154961286",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:17:22.416Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "992375154961286",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:16:54.874Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "331170337892106",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:16:02.124Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T05:16:01.362Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "331170337892106",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:15:49.068Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "331170337892106",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:15:45.875Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "331170337892106",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:15:17.894Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "331170337892106",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:15:17.598Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "331170337892106",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:15:09.362Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "331170337892106",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:15:08.183Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "331170337892106",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:15:07.270Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "331170337892106",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:15:05.881Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "331170337892106",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:15:04.099Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "331170337892106",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:15:02.240Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "331170337892106",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:15:00.879Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "331170337892106",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:14:36.389Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "919080370563672",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:04:25.790Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "919080370563672",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T05:04:01.715Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T05:00:55.193Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1066554128546725",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:51:10.048Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1066554128546725",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:50:41.987Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T04:45:41.304Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "342998445894083",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:38:09.552Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "342998445894083",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:37:46.413Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T04:30:39.595Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "268934391360206",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:25:04.484Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "268934391360206",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:24:41.265Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T04:15:53.498Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "823533192190002",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:15:51.053Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "823533192190002",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:15:40.459Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "823533192190002",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:15:38.285Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "823533192190002",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:15:12.324Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "823533192190002",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:15:12.127Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "823533192190002",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:15:03.196Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "823533192190002",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:15:01.953Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "823533192190002",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:15:00.953Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "823533192190002",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:14:59.779Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "823533192190002",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:14:58.266Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "823533192190002",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:14:56.859Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "823533192190002",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:14:55.269Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "823533192190002",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:14:34.016Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "88844268100431",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:12:03.857Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "88844268100431",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T04:11:40.788Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T04:01:02.165Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "174125770550901",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:59:02.750Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "174125770550901",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:58:40.098Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "241621177051685",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:53:26.226Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "241621177051685",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:53:01.148Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1122659140106511",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:46:48.279Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "1122659140106511",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:46:38.530Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "1122659140106511",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:46:36.738Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "1122659140106511",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:46:16.995Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1122659140106511",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:46:16.849Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1122659140106511",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:46:09.910Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1122659140106511",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:46:08.616Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1122659140106511",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:45:45.679Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T03:45:37.706Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "237392250837193",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:34:54.408Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "237392250837193",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:34:45.527Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "237392250837193",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:34:43.183Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "237392250837193",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:34:18.399Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "237392250837193",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:34:18.176Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "237392250837193",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:34:10.841Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "237392250837193",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:34:09.755Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "237392250837193",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:34:08.573Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "237392250837193",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:34:07.233Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "237392250837193",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:34:05.708Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "237392250837193",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:34:03.990Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "237392250837193",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:34:02.785Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "569953018077815",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:33:53.338Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "569953018077815",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:33:43.776Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "569953018077815",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:33:42.014Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "237392250837193",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:33:38.287Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "569953018077815",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:33:20.433Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "569953018077815",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:33:20.251Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "569953018077815",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:33:13.187Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "569953018077815",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:33:11.976Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "569953018077815",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:32:47.496Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T03:30:53.845Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "209851669201570",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:20:49.568Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "209851669201570",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:20:41.092Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "209851669201570",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:20:39.242Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "209851669201570",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:20:16.046Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "209851669201570",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:20:15.827Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "209851669201570",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:20:08.636Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "209851669201570",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:20:07.210Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "209851669201570",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:19:42.655Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "297404276783631",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:13:14.167Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "297404276783631",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:13:04.338Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "297404276783631",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:13:02.038Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "297404276783631",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:12:40.253Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "297404276783631",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:12:40.043Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "297404276783631",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:12:30.000Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "297404276783631",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:12:28.612Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "297404276783631",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:12:05.136Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1054077094595166",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:02:57.924Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "1054077094595166",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:02:43.202Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "1054077094595166",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:02:39.896Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "1054077094595166",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:02:10.837Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054077094595166",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:02:10.524Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054077094595166",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:01:58.105Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054077094595166",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:01:55.463Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054077094595166",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:01:53.654Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054077094595166",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:01:51.807Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054077094595166",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:01:47.534Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054077094595166",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:01:43.488Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054077094595166",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:01:41.749Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1054077094595166",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T03:01:21.782Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "f6cf06e6-f060-4f1f-8156-32f1cadd2a6a",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T02:41:10.535Z",
+    "source_table": null
+  },
+  {
+    "task_run_id": "a177e706-b26d-4f01-b75a-097617014d80",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T02:37:51.819Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "619319212560711",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T02:23:30.929Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "619319212560711",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T02:23:10.074Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "619319212560711",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T02:23:06.515Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "619319212560711",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T02:22:42.405Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "619319212560711",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T02:22:41.987Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "619319212560711",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T02:21:35.558Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "619319212560711",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T02:21:32.090Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "619319212560711",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-12T02:21:07.148Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T02:13:12.921Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-12T02:11:47.966Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "0e9c86ec-361e-4b0a-8559-08b4c1341221",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-11T18:56:07.552Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "0e9c86ec-361e-4b0a-8559-08b4c1341221",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-11T18:56:04.314Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "0e9c86ec-361e-4b0a-8559-08b4c1341221",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-11T18:55:46.953Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "77e3ec69-61aa-4863-ab89-0667dfa6ff78",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-11T18:55:36.424Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77e3ec69-61aa-4863-ab89-0667dfa6ff78",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-11T18:55:36.278Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77e3ec69-61aa-4863-ab89-0667dfa6ff78",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-11T18:55:32.963Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77e3ec69-61aa-4863-ab89-0667dfa6ff78",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-11T18:55:32.278Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77e3ec69-61aa-4863-ab89-0667dfa6ff78",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-11T18:55:31.979Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77e3ec69-61aa-4863-ab89-0667dfa6ff78",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-11T18:55:31.378Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77e3ec69-61aa-4863-ab89-0667dfa6ff78",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-11T18:55:30.855Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77e3ec69-61aa-4863-ab89-0667dfa6ff78",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-11T18:55:29.946Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77e3ec69-61aa-4863-ab89-0667dfa6ff78",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-11T18:55:28.403Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "a05bca30-f776-461d-b447-ba74aa553dca",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-11T18:55:02.062Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77809355092061",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:48:41.974Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "77809355092061",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:48:26.339Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "77809355092061",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:48:23.598Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "77809355092061",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:47:59.782Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77809355092061",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:47:59.507Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77809355092061",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:47:48.291Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77809355092061",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:47:45.441Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77809355092061",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:47:44.350Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77809355092061",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:47:42.729Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77809355092061",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:47:40.046Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77809355092061",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:47:36.572Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77809355092061",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:47:34.772Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "77809355092061",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:47:14.236Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "7d24c337-76bd-410c-b3f2-d1bbdddeee8c",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-11T18:39:03.891Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "1354c168-6624-47b6-9854-d4a776ad440b",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-11T18:33:15.280Z",
+    "source_table": null
+  },
+  {
+    "task_run_id": "1354c168-6624-47b6-9854-d4a776ad440b",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-11T18:33:07.309Z",
+    "source_table": "devops_catalog.docs.knowledge_base"
+  },
+  {
+    "task_run_id": "1354c168-6624-47b6-9854-d4a776ad440b",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-11T18:33:04.292Z",
+    "source_table": "devops_catalog.docs.knowledge_base"
+  },
+  {
+    "task_run_id": "1354c168-6624-47b6-9854-d4a776ad440b",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-11T18:33:02.781Z",
+    "source_table": null
+  },
+  {
+    "task_run_id": "88402232820597",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:01:27.910Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "88402232820597",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:01:07.424Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "88402232820597",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:01:03.672Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "88402232820597",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:00:33.924Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "88402232820597",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T18:00:33.391Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "88402232820597",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T17:59:42.282Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "88402232820597",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T17:59:27.055Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "88402232820597",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T17:58:12.306Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "676957152761529",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:19:19.015Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "676957152761529",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:19:06.902Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "676957152761529",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:19:04.742Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "676957152761529",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:18:29.471Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "676957152761529",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:18:29.273Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "676957152761529",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:18:21.433Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "676957152761529",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:18:19.806Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "676957152761529",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:17:43.931Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "465569331432038",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:04:32.789Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "465569331432038",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:04:23.870Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "465569331432038",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:04:21.656Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "465569331432038",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:03:48.179Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "465569331432038",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:03:47.925Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "465569331432038",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:03:39.459Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "465569331432038",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:03:37.920Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "465569331432038",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:03:04.975Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "201525012023599",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:02:25.485Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "201525012023599",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:02:25.274Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "201525012023599",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:02:15.991Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "201525012023599",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:02:14.467Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "201525012023599",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T12:01:40.276Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "862565318365622",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:49:15.341Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "862565318365622",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:49:05.936Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "862565318365622",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:49:03.509Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "862565318365622",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:48:32.304Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "862565318365622",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:48:32.103Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "862565318365622",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:48:23.558Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "862565318365622",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:48:22.001Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "862565318365622",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:47:47.363Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1064533637717940",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:34:16.250Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "1064533637717940",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:34:07.040Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "1064533637717940",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:34:04.989Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "1064533637717940",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:33:31.828Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1064533637717940",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:33:31.521Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1064533637717940",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:33:23.503Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1064533637717940",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:33:21.468Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1064533637717940",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:32:46.566Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "990690645375880",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:19:28.649Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "990690645375880",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:19:18.803Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "990690645375880",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:19:16.392Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "990690645375880",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:18:43.334Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "990690645375880",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:18:43.071Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "990690645375880",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:18:34.833Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "990690645375880",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:18:33.127Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "990690645375880",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:17:57.982Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1036469473148963",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:04:21.186Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "1036469473148963",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:04:11.528Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "1036469473148963",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:04:08.721Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "1036469473148963",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:03:34.698Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1036469473148963",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:03:34.417Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1036469473148963",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:03:25.960Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1036469473148963",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:03:24.210Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1036469473148963",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T11:02:50.280Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "794843661680278",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:49:20.009Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "794843661680278",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:49:09.093Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "794843661680278",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:49:06.428Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "794843661680278",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:48:33.030Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "794843661680278",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:48:32.792Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "794843661680278",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:48:23.969Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "794843661680278",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:48:22.369Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "794843661680278",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:47:46.354Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "983247552881915",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:34:15.916Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "983247552881915",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:34:05.992Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "983247552881915",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:34:03.932Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "983247552881915",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:33:28.652Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "983247552881915",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:33:28.395Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "983247552881915",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:33:18.121Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "983247552881915",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:33:16.581Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "983247552881915",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:32:42.035Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1121824160132502",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:19:26.177Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "1121824160132502",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:19:16.832Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "1121824160132502",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:19:14.772Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "1121824160132502",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:18:41.607Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1121824160132502",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:18:41.389Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1121824160132502",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:18:32.705Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1121824160132502",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:18:31.074Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1121824160132502",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:17:58.098Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1026721310151009",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:04:33.014Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "1026721310151009",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:04:21.728Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "1026721310151009",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:04:19.306Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "1026721310151009",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:03:45.089Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1026721310151009",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:03:44.788Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1026721310151009",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:03:35.827Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1026721310151009",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:03:33.983Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "1026721310151009",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T10:02:57.670Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "554859757895724",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:49:26.575Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "554859757895724",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:49:16.434Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "554859757895724",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:49:14.153Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "554859757895724",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:48:39.996Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "554859757895724",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:48:39.774Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "554859757895724",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:48:30.483Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "554859757895724",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:48:28.327Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "554859757895724",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:47:51.466Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "269881905513732",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:34:27.250Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "269881905513732",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:34:17.034Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "269881905513732",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:34:14.628Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "269881905513732",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:33:41.088Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "269881905513732",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:33:40.742Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "269881905513732",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:33:30.010Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "269881905513732",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:33:28.118Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "269881905513732",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:32:52.336Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "363242096054719",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:19:34.760Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "363242096054719",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:19:19.473Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "363242096054719",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:19:16.593Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "363242096054719",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:18:39.792Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "363242096054719",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:18:39.509Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "363242096054719",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:18:22.076Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "363242096054719",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:18:19.162Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "363242096054719",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T09:17:42.858Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "791309982261707",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T08:18:59.244Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "791309982261707",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T08:18:29.332Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "791309982261707",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T08:18:24.270Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "791309982261707",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T08:17:32.600Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "791309982261707",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T08:17:31.879Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "791309982261707",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T08:16:28.696Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "791309982261707",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T08:16:06.693Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "791309982261707",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-11T08:04:13.611Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": null,
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-11T06:58:45.348Z",
+    "source_table": "system.access.table_lineage"
+  },
+  {
+    "task_run_id": "445852642752483",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-10T12:16:28.741Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "677406228427160",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:52:18.358Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "677406228427160",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:52:17.843Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "677406228427160",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:52:17.583Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "677406228427160",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:52:16.934Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "677406228427160",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:52:16.365Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "677406228427160",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:52:15.273Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "677406228427160",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:52:13.726Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "677406228427160",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:51:59.959Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "413132882381164",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:48:35.197Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "413132882381164",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:48:32.124Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "413132882381164",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:48:30.765Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "413132882381164",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:48:20.758Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "413132882381164",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:48:20.591Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "413132882381164",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:48:16.230Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "413132882381164",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:48:15.454Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "413132882381164",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:48:15.193Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "413132882381164",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:48:14.548Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "413132882381164",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:48:13.969Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "413132882381164",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:48:12.869Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "413132882381164",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:48:11.420Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "413132882381164",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-09T11:47:56.748Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "7dfb29d8-7100-401b-bf7d-e5527bd76858",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-09T11:00:35.010Z",
+    "source_table": null
+  },
+  {
+    "task_run_id": "7dfb29d8-7100-401b-bf7d-e5527bd76858",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-09T11:00:25.810Z",
+    "source_table": "devops_catalog.docs.knowledge_base"
+  },
+  {
+    "task_run_id": "7dfb29d8-7100-401b-bf7d-e5527bd76858",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-09T11:00:21.137Z",
+    "source_table": "devops_catalog.docs.knowledge_base"
+  },
+  {
+    "task_run_id": "7dfb29d8-7100-401b-bf7d-e5527bd76858",
+    "table_name": null,
+    "entity_type": "PIPELINE",
+    "write_time": "2026-02-09T11:00:11.506Z",
+    "source_table": null
+  },
+  {
+    "task_run_id": "73e5d580-28c9-4a5f-bcc9-261658e67d83",
+    "table_name": "lineage_poc.sla_customer_gold.customer_gold",
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-09T10:05:56.471Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "73e5d580-28c9-4a5f-bcc9-261658e67d83",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-09T10:05:49.648Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "73e5d580-28c9-4a5f-bcc9-261658e67d83",
+    "table_name": null,
+    "entity_type": "NOTEBOOK",
+    "write_time": "2026-02-09T10:05:42.049Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "855233818204667",
+    "table_name": "lineage_poc.sla_gold.gold_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:46:01.842Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "855233818204667",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:45:48.166Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "855233818204667",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:45:45.623Z",
+    "source_table": "lineage_poc.sla_silver.sales_order_table"
+  },
+  {
+    "task_run_id": "855233818204667",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:45:20.912Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "855233818204667",
+    "table_name": "lineage_poc.sla_silver.sales_order_table",
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:45:20.485Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "855233818204667",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:44:27.539Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "855233818204667",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:44:14.021Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "855233818204667",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:36:38.406Z",
+    "source_table": "lineage_poc.sla_raw.sales_orders"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:54.694Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": "lineage_poc.sla_customer_gold.agg_regional_summary",
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:54.565Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:52.410Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": "lineage_poc.sla_customer_gold.fact_customer_metrics",
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:52.260Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:49.905Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": "lineage_poc.sla_customer_gold.dim_region",
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:49.786Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": "lineage_poc.sla_customer_gold.dim_customer",
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:47.645Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:45.213Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:44.474Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:44.086Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:43.379Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:42.946Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:42.185Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:40.832Z",
+    "source_table": "lineage_poc.sla_customer_silver.customer_silver"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:30.043Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": "lineage_poc.sla_customer_silver.customer_silver",
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:29.861Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:26.027Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:25.481Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:25.225Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:24.611Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:23.917Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:22.781Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:21.157Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  },
+  {
+    "task_run_id": "957579462964197",
+    "table_name": null,
+    "entity_type": "JOB",
+    "write_time": "2026-02-08T13:20:03.456Z",
+    "source_table": "lineage_poc.sla_customer_bronze.customers"
+  }
+]

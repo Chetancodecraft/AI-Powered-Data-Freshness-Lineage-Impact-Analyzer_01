@@ -22,14 +22,14 @@ def fetch_pbi_lineage() -> List[Dict]:
         {
             "workspace": "Sales Intelligence",
             "dataset": "Sales_Executive_Dashboard",
-            "upstream_table": "main.curated.sales_orders",
+            "upstream_table": "lineage_poc.sla_gold.gold_order_table",
             "report_name": "Monthly Sales Review",
             "type": "POWER_BI_REPORT"
         },
         {
             "workspace": "Operation Excellence",
             "dataset": "Customer_Churn_Analysis",
-            "upstream_table": "main.curated.customer_profiles",
+            "upstream_table": "lineage_poc.sla_silver.sales_order_table",
             "report_name": "Customer KPI Report",
             "type": "POWER_BI_REPORT"
         }

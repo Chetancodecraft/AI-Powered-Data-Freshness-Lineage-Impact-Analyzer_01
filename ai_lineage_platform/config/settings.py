@@ -1,6 +1,9 @@
 import os
 from dotenv import load_dotenv
 
+# Lakehouse Schema settings
+LINEAGE_TABLE = "lineage_poc.lineage_fact"
+
 # Calculate path to .env in the same folder as this script
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 ENV_PATH = os.path.join(BASE_DIR, ".env")
